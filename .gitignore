@@ -1,0 +1,8 @@
+.env
+dog/token.txt
+venv/
+__pycache__/
+*.pyc
+models/*.onnx
+models/*.onnx.json
+.DS_Store

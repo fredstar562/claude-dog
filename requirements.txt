@@ -1,0 +1,6 @@
+anthropic
+mediapipe
+faster-whisper
+piper-tts
+sounddevice
+numpy
